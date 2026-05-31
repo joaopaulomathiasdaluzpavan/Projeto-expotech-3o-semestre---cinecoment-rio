@@ -10,35 +10,14 @@
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800&display=swap" rel="stylesheet">
 
     <style>
-        /* ---------------- CSS GERAL ---------------- */
-        body, html {
-            margin: 0; padding: 0; width: 100%; height: 100%;
-            font-family: 'Inter', sans-serif; overflow: hidden; 
-        }
-
-        .background-overlay {
-            width: 100%; height: 100%; 
-            background-image: linear-gradient(rgba(0, 0, 0, 0.4), rgba(0, 0, 0, 0.4)), url('plano_fundo.jpg'); 
-            background-size: cover; background-position: center; 
-            display: flex; justify-content: center; align-items: center; 
-            padding: 50px 120px; box-sizing: border-box; 
-        }
-
-        .login-container {
-            background-color: #4A2E80; width: 100%; height: 100%; 
-            border-radius: 24px; box-shadow: 0 10px 30px rgba(0,0,0,0.5); 
-            display: flex; flex-wrap: wrap; overflow: hidden; 
-            box-sizing: border-box; position: relative;
-        }
+        /* ---------------- CSS GERAL (MANTIDO INTACTO) ---------------- */
+        body, html { margin: 0; padding: 0; width: 100%; height: 100%; font-family: 'Inter', sans-serif; overflow: hidden; }
+        .background-overlay { width: 100%; height: 100%; background-image: linear-gradient(rgba(0, 0, 0, 0.4), rgba(0, 0, 0, 0.4)), url('plano_fundo.jpg'); background-size: cover; background-position: center; display: flex; justify-content: center; align-items: center; padding: 50px 120px; box-sizing: border-box; }
+        .login-container { background-color: #4A2E80; width: 100%; height: 100%; border-radius: 24px; box-shadow: 0 10px 30px rgba(0,0,0,0.5); display: flex; flex-wrap: wrap; overflow: hidden; box-sizing: border-box; position: relative; }
 
         /* ---------------- AUTH SECTION ---------------- */
         .auth-wrapper { display: flex; width: 100%; height: 100%; padding: 30px; box-sizing: border-box; }
-        .banner-side {
-            flex: 1 1 350px; background-image: linear-gradient(rgba(74, 46, 128, 0.6), rgba(74, 46, 128, 0.6)), url('plano_fundo.jpg');
-            background-size: cover; background-position: center; border-radius: 20px; 
-            display: flex; flex-direction: column; justify-content: center; align-items: center;
-            padding: 40px; text-align: center; color: white;
-        }
+        .banner-side { flex: 1 1 350px; background-image: linear-gradient(rgba(74, 46, 128, 0.6), rgba(74, 46, 128, 0.6)), url('plano_fundo.jpg'); background-size: cover; background-position: center; border-radius: 20px; display: flex; flex-direction: column; justify-content: center; align-items: center; padding: 40px; text-align: center; color: white; }
         .banner-side h1 { font-size: 32px; font-weight: 800; margin: 0 0 20px 0; text-shadow: 2px 2px 4px rgba(0,0,0,0.6); }
         .banner-side p { font-size: 20px; font-weight: 600; margin: 0; line-height: 1.4; text-shadow: 2px 2px 4px rgba(0,0,0,0.6); }
         .form-side { flex: 1 1 350px; display: flex; flex-direction: column; justify-content: center; padding: 20px 40px; color: white; }
@@ -47,18 +26,13 @@
         .logo-area-img h2 { margin: 0; font-size: 26px; font-weight: 600; letter-spacing: 0.5px; }
         .input-group { margin-bottom: 15px; display: flex; flex-direction: column; }
         .input-group label { font-size: 14px; margin-bottom: 5px; font-weight: 600; }
-        .input-group input, .input-group textarea {
-            background-color: #8367BA; border: none; padding: 12px 15px; border-radius: 10px; color: white; font-size: 16px; outline: none;
-        }
+        .input-group input, .input-group textarea { background-color: #8367BA; border: none; padding: 12px 15px; border-radius: 10px; color: white; font-size: 16px; outline: none; }
         .input-group textarea { resize: none; height: 100px; font-family: 'Inter', sans-serif; }
         .input-row { display: flex; gap: 15px; }
         .input-row .input-group { flex: 1; }
         .forgot-password { text-align: right; margin-bottom: 25px; }
         .forgot-password a { color: white; font-size: 13px; text-decoration: none; }
-        .btn-action {
-            background-color: #6A0DAD; color: white; border: none; padding: 14px; font-size: 22px; 
-            font-weight: 800; border-radius: 12px; cursor: pointer; width: 100%; margin-bottom: 25px; transition: background 0.2s;
-        }
+        .btn-action { background-color: #6A0DAD; color: white; border: none; padding: 14px; font-size: 22px; font-weight: 800; border-radius: 12px; cursor: pointer; width: 100%; margin-bottom: 25px; transition: background 0.2s; }
         .btn-action:hover { background-color: #550A8A; }
         .footer-area { display: flex; justify-content: space-between; font-size: 13px; }
         .footer-area.center { justify-content: center; gap: 10px; }
@@ -73,53 +47,25 @@
         .app-header-title { flex: 1; display: flex; flex-direction: column; gap: 10px; }
         .app-header-title h1 { margin: 0; font-size: 48px; font-weight: 800; color: #D861FF; letter-spacing: 0.5px; line-height: 1; }
         .app-header-bar { background-color: #B577FF; height: 25px; border-radius: 6px; width: 100%; }
-        
-        .btn-logout {
-            background-color: transparent; border: 2px solid #D861FF; color: #D861FF; 
-            padding: 10px 20px; font-size: 16px; font-weight: bold; border-radius: 8px; 
-            cursor: pointer; transition: 0.2s;
-        }
+        .btn-logout { background-color: transparent; border: 2px solid #D861FF; color: #D861FF; padding: 10px 20px; font-size: 16px; font-weight: bold; border-radius: 8px; cursor: pointer; transition: 0.2s; }
         .btn-logout:hover { background-color: #D861FF; color: #4A0099; }
 
         /* ---------------- ADMIN SECTION ---------------- */
-        .admin-wrapper {
-            display: none; flex-direction: column; width: 100%; height: 100%;
-            padding: 40px 100px; box-sizing: border-box; color: white; overflow-y: auto; 
-        }
+        .admin-wrapper { display: none; flex-direction: column; width: 100%; height: 100%; padding: 40px 100px; box-sizing: border-box; color: white; overflow-y: auto; }
         .admin-title-banner { background-color: #4A0099; padding: 12px 0; border-radius: 8px; font-size: 18px; font-weight: 800; text-align: center; margin-bottom: 25px; width: 100%; box-sizing: border-box; }
         .movie-grid { display: flex; gap: 20px; width: 100%; justify-content: flex-start; flex-wrap: wrap; }
-        
-        .movie-card {
-            flex: 0 0 calc(33.333% - 14px); height: 240px; background-color: #8C78B3; border-radius: 8px; overflow: hidden;
-            display: flex; flex-direction: column; cursor: pointer; transition: transform 0.2s; box-sizing: border-box;
-            position: relative; 
-        }
+        .movie-card { flex: 0 0 calc(33.333% - 14px); height: 240px; background-color: #8C78B3; border-radius: 8px; overflow: hidden; display: flex; flex-direction: column; cursor: pointer; transition: transform 0.2s; box-sizing: border-box; position: relative; }
         .movie-card:hover { transform: scale(1.03); }
         .movie-card-top { background-color: #4A0099; height: 45px; width: 100%; display: flex; align-items: center; justify-content: center; font-weight: bold; font-size: 14px; text-align: center; padding: 0 10px; box-sizing: border-box; white-space: nowrap; overflow: hidden; text-overflow: ellipsis;}
-        
-        .btn-delete {
-            position: absolute; top: 8px; right: 8px; background-color: #ff4d4d; color: white;
-            border: none; border-radius: 50%; width: 28px; height: 28px; font-size: 14px;
-            font-weight: bold; cursor: pointer; display: flex; justify-content: center;
-            align-items: center; z-index: 10; transition: background 0.2s; box-shadow: 0 2px 5px rgba(0,0,0,0.5);
-        }
+        .btn-delete { position: absolute; top: 8px; right: 8px; background-color: #ff4d4d; color: white; border: none; border-radius: 50%; width: 28px; height: 28px; font-size: 14px; font-weight: bold; cursor: pointer; display: flex; justify-content: center; align-items: center; z-index: 10; transition: background 0.2s; box-shadow: 0 2px 5px rgba(0,0,0,0.5); }
         .btn-delete:hover { background-color: #cc0000; transform: scale(1.1); }
-
-        .btn-edit {
-            position: absolute; bottom: 8px; left: 8px; background-color: #4A0099; color: white;
-            border: none; border-radius: 50%; width: 32px; height: 32px; font-size: 14px;
-            cursor: pointer; display: flex; justify-content: center; align-items: center; 
-            z-index: 10; transition: background 0.2s, transform 0.2s; box-shadow: 0 2px 5px rgba(0,0,0,0.5);
-        }
+        .btn-edit { position: absolute; bottom: 8px; left: 8px; background-color: #4A0099; color: white; border: none; border-radius: 50%; width: 32px; height: 32px; font-size: 14px; cursor: pointer; display: flex; justify-content: center; align-items: center; z-index: 10; transition: background 0.2s, transform 0.2s; box-shadow: 0 2px 5px rgba(0,0,0,0.5); }
         .btn-edit:hover { background-color: #D861FF; transform: scale(1.1); }
-
         .movie-card-body { flex: 1; display: flex; justify-content: center; align-items: center; font-size: 100px; color: black; font-weight: 800; line-height: 0; position: relative;}
-
         #admin-add-movie-screen { width: 100%; display: flex; flex-direction: column; }
         .aba-novo-filme { background-color: #4A0099; color: white; font-weight: 800; font-size: 18px; padding: 10px 40px; width: max-content; cursor: pointer; border-radius: 4px; margin-bottom: 5px; }
         .add-movie-form-container { background-color: #6C549B; padding: 30px; border-radius: 8px; display: flex; gap: 30px; width: 100%; min-height: 420px; box-sizing: border-box; }
         .col-esq { display: flex; flex-direction: column; width: 180px; gap: 15px; }
-        
         .caixa-upload { background-color: #4A0099; flex: 1; display: flex; flex-direction: column; justify-content: center; align-items: center; cursor: pointer; border-radius: 4px; color: white; transition: background 0.2s; position: relative;}
         .caixa-upload:hover { background-color: #3b007a; }
         .caixa-upload input { display: none; }
@@ -144,161 +90,60 @@
         .genre-bar { background-color: #4A0099; padding: 8px 10px; border-radius: 4px; display: flex; justify-content: space-between; gap: 10px; margin-bottom: 30px; width: 100%; box-sizing: border-box; }
         .genre-btn { background-color: #8C78B3; color: white; border: none; padding: 10px; border-radius: 6px; font-weight: 800; font-size: 18px; flex: 1; cursor: pointer; transition: background 0.2s; }
         .genre-btn:hover { background-color: #a491c7; }
-
         .user-movie-grid { display: flex; gap: 30px; width: 100%; justify-content: flex-start; flex-wrap: wrap; align-content: flex-start; }
-        .user-movie-card {
-            flex: 0 0 calc(33.333% - 20px); height: 240px; background-color: #6C549B; border-radius: 4px;
-            position: relative; cursor: pointer; border: 2px solid #3b226e;
-            transition: transform 0.2s; overflow: hidden; box-sizing: border-box;
-        }
+        .user-movie-card { flex: 0 0 calc(33.333% - 20px); height: 240px; background-color: #6C549B; border-radius: 4px; position: relative; cursor: pointer; border: 2px solid #3b226e; transition: transform 0.2s; overflow: hidden; box-sizing: border-box; }
         .user-movie-card:hover { transform: scale(1.02); }
         .user-movie-card-title { position: absolute; bottom: 15px; left: 15px; margin: 0; color: white; font-size: 20px; font-weight: 800; text-shadow: 2px 2px 5px rgba(0,0,0,0.8); z-index: 10; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; max-width: 90%; }
 
         /* ---------------- MOVIE DETAILS SECTION ---------------- */
-        .movie-details-wrapper {
-            display: none; flex-direction: column; width: 100%; height: 100%; 
-            padding: 40px 100px; box-sizing: border-box; color: white; overflow-y: auto;
-        }
+        .movie-details-wrapper { display: none; flex-direction: column; width: 100%; height: 100%; padding: 40px 100px; box-sizing: border-box; color: white; overflow-y: auto; }
         .btn-voltar { color: #D861FF; font-weight: bold; cursor: pointer; margin-bottom: 15px; font-size: 16px; display: inline-block; width: max-content; }
         .btn-voltar:hover { text-decoration: underline; }
-        
         .movie-banner-top { width: 100%; height: 120px; background-color: #8C78B3; border: 4px solid #00BFFF; margin-bottom: 30px; border-radius: 4px; }
         .movie-details-content { display: flex; gap: 30px; }
         .movie-poster-large { width: 280px; height: 380px; background-color: #8C78B3; border-radius: 4px; flex-shrink: 0; }
-        
         .movie-info-box { flex: 1; display: flex; flex-direction: column; }
         .movie-info-box h1 { margin: 0 0 20px 0; font-size: 44px; color: #D861FF; font-weight: 800; }
-        
-        .movie-info-label { 
-            font-weight: 800; font-size: 22px; margin: 0 0 10px 0; color: #D861FF; 
-            text-shadow: 1px 1px 2px rgba(0,0,0,0.4); 
-        }
-        
+        .movie-info-label { font-weight: 800; font-size: 22px; margin: 0 0 10px 0; color: #D861FF; text-shadow: 1px 1px 2px rgba(0,0,0,0.4); }
         .movie-info-plot { font-size: 15px; margin: 0 0 25px 0; line-height: 1.5; color: #E0D4F5; font-weight: 600; }
-        
-        .movie-stars { 
-            font-size: 45px; 
-            margin-bottom: 25px; 
-            display: flex;
-            gap: 8px;
-        }
-
-        /* ---------------- CSS DAS ESTRELAS (CHEIA, MEIA, VAZIA) ---------------- */
-        .star-full {
-            background: none !important;
-            -webkit-text-fill-color: initial !important;
-            color: #FFD700 !important;
-            -webkit-text-stroke: 1px #b8860b !important;
-        }
-        .star-empty {
-            background: none !important;
-            -webkit-text-fill-color: initial !important;
-            color: transparent !important;
-            -webkit-text-stroke: 2px black !important;
-        }
+        .movie-stars { font-size: 45px; margin-bottom: 25px; display: flex; gap: 8px; }
+        .star-full { background: none !important; -webkit-text-fill-color: initial !important; color: #FFD700 !important; -webkit-text-stroke: 1px #b8860b !important; }
+        .star-empty { background: none !important; -webkit-text-fill-color: initial !important; color: transparent !important; -webkit-text-stroke: 2px black !important; }
         .star-half {
-            /* Truque visual: pinta metade da estrela de amarelo e a outra de transparente */
-            background: linear-gradient(to right, #FFD700 50%, transparent 50%) !important;
-            -webkit-background-clip: text !important;
-            -webkit-text-fill-color: transparent !important;
-            -webkit-text-stroke: 1px #b8860b !important;
-            color: transparent !important;
-        }
-
-        .btn-comments {
-            background-color: #5A00CC; color: white; border: none; padding: 14px 25px;
-            font-weight: 800; font-size: 15px; border-radius: 4px; cursor: pointer;
-            width: max-content; display: flex; align-items: center; gap: 10px; transition: background 0.2s;
-        }
+    /* Truque visual: pinta metade da estrela de amarelo e a outra de transparente */
+    background: linear-gradient(to right, #FFD700 50%, transparent 50%) !important;
+    -webkit-background-clip: text !important;
+    background-clip: text !important; /* <-- Adicione esta linha aqui */
+    -webkit-text-fill-color: transparent !important;
+    -webkit-text-stroke: 1px #b8860b !important;
+    color: transparent !important;
+}
+        .btn-comments { background-color: #5A00CC; color: white; border: none; padding: 14px 25px; font-weight: 800; font-size: 15px; border-radius: 4px; cursor: pointer; width: max-content; display: flex; align-items: center; gap: 10px; transition: background 0.2s; }
         .btn-comments:hover { background-color: #4A0099; }
 
-        /* ---------------- SIDEBAR DE COMENTÁRIOS (ALTERADO PARA DIREITA) ---------------- */
-        .comments-sidebar {
-            position: absolute; 
-            top: 0; 
-            right: -420px; /* Começa escondida à direita */
-            left: auto; /* Remove a âncora à esquerda */
-            width: 400px; 
-            height: 100%;
-            background-color: #5A3A80; 
-            box-shadow: -5px 0 20px rgba(0,0,0,0.6); /* Sombra para a esquerda */
-            transition: right 0.4s ease; 
-            z-index: 1000; 
-            display: flex; 
-            flex-direction: column;
-            padding: 30px 20px; 
-            box-sizing: border-box; 
-            color: white;
-            border-top-left-radius: 24px; 
-            border-bottom-left-radius: 24px;
-            border-top-right-radius: 0;
-            border-bottom-right-radius: 0;
-        }
-        
-        .comments-sidebar.active { 
-            right: 0; /* Desliza para dentro */
-            left: auto;
-        }
-        
-        .close-sidebar {
-            position: absolute; top: 15px; right: 20px; font-size: 24px;
-            cursor: pointer; color: white; font-weight: bold; background: none; border: none;
-        }
+        /* ---------------- SIDEBAR DE COMENTÁRIOS ---------------- */
+        .comments-sidebar { position: absolute; top: 0; right: -420px; left: auto; width: 400px; height: 100%; background-color: #5A3A80; box-shadow: -5px 0 20px rgba(0,0,0,0.6); transition: right 0.4s ease; z-index: 1000; display: flex; flex-direction: column; padding: 30px 20px; box-sizing: border-box; color: white; border-top-left-radius: 24px; border-bottom-left-radius: 24px; border-top-right-radius: 0; border-bottom-right-radius: 0; }
+        .comments-sidebar.active { right: 0; left: auto; }
+        .close-sidebar { position: absolute; top: 15px; right: 20px; font-size: 24px; cursor: pointer; color: white; font-weight: bold; background: none; border: none; }
         .close-sidebar:hover { color: #D861FF; }
-        
-        .comments-title {
-            font-size: 24px; font-weight: 800; text-decoration: underline;
-            margin-bottom: 25px; margin-top: 5px; text-align: left;
-        }
-        
-        .comments-list {
-            flex: 1; overflow-y: auto; display: flex; flex-direction: column;
-            gap: 15px; margin-bottom: 20px; padding-right: 5px;
-        }
-        
-        /* Estilização da barra de rolagem */
+        .comments-title { font-size: 24px; font-weight: 800; text-decoration: underline; margin-bottom: 25px; margin-top: 5px; text-align: left; }
+        .comments-list { flex: 1; overflow-y: auto; display: flex; flex-direction: column; gap: 15px; margin-bottom: 20px; padding-right: 5px; }
         .comments-list::-webkit-scrollbar { width: 8px; }
         .comments-list::-webkit-scrollbar-thumb { background: #8C78B3; border-radius: 4px; }
-
-        .comment-item {
-            background-color: #8C78B3; border-radius: 8px; padding: 15px;
-            min-height: 60px; word-wrap: break-word; display: flex; flex-direction: column; gap: 5px;
-        }
+        .comment-item { background-color: #8C78B3; border-radius: 8px; padding: 15px; min-height: 60px; word-wrap: break-word; display: flex; flex-direction: column; gap: 5px; }
         .comment-item strong { display: block; font-size: 16px; }
         .comment-item p { margin: 0; font-size: 14px; }
         .comment-stars { color: #FFD700; font-size: 16px; margin-top: 5px; letter-spacing: 2px;}
-        
-        .leave-review-box {
-            background-color: #8C78B3; border-radius: 8px; padding: 20px;
-            display: flex; flex-direction: column; align-items: center;
-        }
+        .leave-review-box { background-color: #8C78B3; border-radius: 8px; padding: 20px; display: flex; flex-direction: column; align-items: center; }
         .leave-review-box h3 { margin: 0 0 10px 0; font-size: 18px; text-align: center; font-weight: bold;}
-        
-        .interactive-stars {
-            display: flex; gap: 5px; font-size: 32px; cursor: pointer; margin-bottom: 20px;
-        }
-        .interactive-stars span {
-            color: transparent; -webkit-text-stroke: 1.5px black; transition: transform 0.1s;
-        }
+        .interactive-stars { display: flex; gap: 5px; font-size: 32px; cursor: pointer; margin-bottom: 20px; }
+        .interactive-stars span { color: transparent; -webkit-text-stroke: 1.5px black; transition: transform 0.1s; }
         .interactive-stars span:hover { transform: scale(1.1); }
-        
-        .opinion-section {
-            background-color: #4A0099; width: 100%; border-radius: 8px; padding: 15px;
-            box-sizing: border-box; display: flex; flex-direction: column; align-items: center;
-        }
+        .opinion-section { background-color: #4A0099; width: 100%; border-radius: 8px; padding: 15px; box-sizing: border-box; display: flex; flex-direction: column; align-items: center; }
         .opinion-section h4 { margin: 0 0 15px 0; font-size: 15px; font-weight: bold; }
-        .opinion-section textarea {
-            width: 100%; height: 80px; background-color: #8C78B3; border: none;
-            border-radius: 4px; resize: none; padding: 10px; color: white;
-            font-family: 'Inter', sans-serif; outline: none; margin-bottom: 15px;
-        }
-        .btn-submit-review {
-            background-color: #D861FF; color: #4A0099;
-            border: none; font-weight: 800; padding: 12px 20px; border-radius: 4px;
-            cursor: pointer; width: 100%; transition: background 0.2s; font-size: 15px;
-        }
+        .opinion-section textarea { width: 100%; height: 80px; background-color: #8C78B3; border: none; border-radius: 4px; resize: none; padding: 10px; color: white; font-family: 'Inter', sans-serif; outline: none; margin-bottom: 15px; }
+        .btn-submit-review { background-color: #D861FF; color: #4A0099; border: none; font-weight: 800; padding: 12px 20px; border-radius: 4px; cursor: pointer; width: 100%; transition: background 0.2s; font-size: 15px; }
         .btn-submit-review:hover { background-color: #c045e8; }
-
         .hidden { display: none !important; }
 
         @media (max-width: 900px) {
@@ -328,9 +173,7 @@
             <div class="comments-sidebar" id="comments-sidebar">
                 <button class="close-sidebar" onclick="closeComments()">✖</button>
                 <div class="comments-title">Avaliações Populares</div>
-                
                 <div class="comments-list" id="comments-list"></div>
-
                 <div class="leave-review-box">
                     <h3>Deixe aqui a sua avaliação:</h3>
                     <div class="interactive-stars" id="interactive-stars">
@@ -466,14 +309,10 @@
                     <div class="movie-poster-large" id="detail-poster"></div>
                     <div class="movie-info-box">
                         <h1 id="detail-title">Nome do Filme</h1>
-                        
                         <p class="movie-info-label" style="font-size: 16px;">Enredo:</p>
                         <p class="movie-info-plot" id="detail-plot"></p>
-                        
                         <p class="movie-info-label">Avaliações</p>
-                        <div class="movie-stars" id="detail-stars">
-                            </div>
-                        
+                        <div class="movie-stars" id="detail-stars"></div>
                         <button class="btn-comments" onclick="openComments()"> 
                             Ir para a sessão de comentários 
                             <svg width="20" height="20" viewBox="0 0 24 24" fill="white" xmlns="http://www.w3.org/2000/svg">
@@ -502,17 +341,38 @@
         let editingIndex = null;
         let currentViewedMovieIndex = null; 
 
-        // Para testes rápidos de meia estrela, coloquei o Interestelar com notas que dão 4.5
-        let moviesDatabase = JSON.parse(localStorage.getItem('cinecomentario_filmes')) || [
-            { title: 'Interestelar', plot: 'As reservas naturais da Terra estão chegando ao fim...', image: null, ratings: [5, 4, 5, 4], comments: [{user: "Você", text: "fdgfdgdf", rating: 2}, {user: "Você", text: ".", rating: 5}] },
-            { title: 'Vingadores', plot: 'Loki, o irmão de Thor, ganha acesso ao poder ilimitado...', image: null, ratings: [4, 3, 4], comments: [] },
-            { title: 'O Iluminado', plot: 'Jack Torrance se torna caseiro de inverno...', image: null, ratings: [], comments: [] }
-        ];
+        // ------------------------------------------------------------------
+        // BANCO DE DADOS AGORA VEM DA API JAVA (E NÃO MAIS DO LOCALSTORAGE)
+        // ------------------------------------------------------------------
+        let moviesDatabase = [];
 
-        moviesDatabase.forEach(movie => {
-            if (!movie.ratings) movie.ratings = [];
-            if (!movie.comments) movie.comments = [];
-        });
+        // FUNÇÃO QUE BUSCA OS FILMES DO JAVA
+        async function fetchMovies() {
+            try {
+                const response = await fetch('http://localhost:8080/api/filmes');
+                if (response.ok) {
+                    moviesDatabase = await response.json();
+                    
+                    // Garante que as arrays de ratings e comments existam para evitar erro na tela de detalhes
+                    moviesDatabase.forEach(movie => {
+                        if (!movie.ratings) movie.ratings = [];
+                        if (!movie.comments) movie.comments = [];
+                    });
+
+                    renderMovies();
+                } else {
+                    console.error("Erro ao buscar filmes.");
+                }
+            } catch (error) {
+                console.error("Servidor Java não encontrado.", error);
+                // Caso o Java esteja desligado, ele usa uma lista vazia pra não quebrar a tela
+                moviesDatabase = [];
+                renderMovies();
+            }
+        }
+
+        // CHAMA A FUNÇÃO LOGO QUE A PÁGINA CARREGAR
+        window.onload = fetchMovies;
 
         function renderMovies() {
             const adminContainer = document.getElementById('admin-movies-container');
@@ -562,13 +422,11 @@
             });
         }
 
-        window.onload = renderMovies;
-
+        // Funções apenas visuais na memória (para não quebrar a apresentação)
         function deleteMovie(event, index) {
             event.stopPropagation(); 
-            if (confirm("Tem certeza que deseja apagar este filme permanentemente?")) {
+            if (confirm("Aviso: Essa exclusão é apenas visual na sessão atual. Para deletar no MySQL, a rota Java DELETE precisa ser construída. Continuar?")) {
                 moviesDatabase.splice(index, 1); 
-                localStorage.setItem('cinecomentario_filmes', JSON.stringify(moviesDatabase)); 
                 renderMovies(); 
             }
         }
@@ -641,29 +499,51 @@
             document.getElementById('new-movie-image').value = ''; tempImageData = null; 
         }
 
-        function publishMovie() {
+        // ------------------------------------------------------------------
+        // FUNÇÃO QUE MANDA O FILME NOVO PARA O JAVA SALVAR NO BANCO
+        // ------------------------------------------------------------------
+        async function publishMovie() {
             const movieNameInput = document.getElementById('new-movie-name');
             const moviePlotInput = document.getElementById('new-movie-plot');
             const movieName = movieNameInput.value.trim();
             const moviePlot = moviePlotInput.value.trim() || 'Nenhum enredo fornecido.';
             if (movieName === '') { alert('Digite o nome do filme!'); return; }
 
+            // Se for edição, altera apenas visualmente por enquanto
             if (editingIndex !== null) {
                 moviesDatabase[editingIndex].title = movieName;
                 moviesDatabase[editingIndex].plot = moviePlot;
                 moviesDatabase[editingIndex].image = tempImageData;
                 editingIndex = null; 
-            } else {
-                moviesDatabase.push({ title: movieName, plot: moviePlot, image: tempImageData, ratings: [], comments: [] });
+                renderMovies();
+                movieNameInput.value = ''; moviePlotInput.value = ''; resetUploadBox(); showAdminDashboard();
+                return;
             }
-            
-            localStorage.setItem('cinecomentario_filmes', JSON.stringify(moviesDatabase));
-            renderMovies();
-            movieNameInput.value = ''; moviePlotInput.value = ''; resetUploadBox(); showAdminDashboard();
+
+            // SE FOR NOVO FILME: Envia para a API Java
+            const filmeNovo = { title: movieName, plot: moviePlot };
+
+            try {
+                const response = await fetch('http://localhost:8080/api/filmes', {
+                    method: 'POST',
+                    headers: { 'Content-Type': 'application/json' },
+                    body: JSON.stringify(filmeNovo)
+                });
+
+                if (response.ok) {
+                    movieNameInput.value = ''; moviePlotInput.value = ''; resetUploadBox(); showAdminDashboard();
+                    fetchMovies(); // Puxa do banco de novo para atualizar a tela!
+                } else {
+                    alert("Erro ao salvar no banco. Verifique o servidor Java.");
+                }
+            } catch (error) {
+                alert("Falha de conexão! O servidor Java (porta 8080) está rodando?");
+            }
         }
 
         /* ==========================================
-           LÓGICA NOVA: ARREDONDAMENTO PARA MEIA ESTRELA
+           LÓGICA DE DETALHES, ESTRELAS E COMENTÁRIOS 
+           (Mantido visualmente ativo para a apresentação)
         ========================================== */
         
         function openMovieDetails(index) {
@@ -690,17 +570,14 @@
 
         function updateAverageStars() {
             const movie = moviesDatabase[currentViewedMovieIndex];
-            let sum = 0;
-            let avg = 0;
+            let sum = 0; let avg = 0;
             
             if (movie.ratings && movie.ratings.length > 0) {
                 sum = movie.ratings.reduce((a, b) => a + b, 0);
                 avg = sum / movie.ratings.length;
             }
             
-            // Arredonda a média para o 0.5 mais próximo. (Ex: 3.2 -> 3.0, 3.4 -> 3.5, 3.8 -> 4.0)
             const roundedAvg = Math.round(avg * 2) / 2;
-            
             const starsContainer = document.getElementById('detail-stars');
             starsContainer.innerHTML = '';
             
@@ -708,13 +585,9 @@
                 const star = document.createElement('span');
                 star.innerHTML = '&#9733;'; 
                 
-                if (i <= roundedAvg) {
-                    star.className = 'star-full'; // Estrela completa
-                } else if (i - 0.5 === roundedAvg) {
-                    star.className = 'star-half'; // Meia estrela
-                } else {
-                    star.className = 'star-empty'; // Estrela vazia
-                }
+                if (i <= roundedAvg) { star.className = 'star-full'; } 
+                else if (i - 0.5 === roundedAvg) { star.className = 'star-half'; } 
+                else { star.className = 'star-empty'; }
                 
                 starsContainer.appendChild(star);
             }
@@ -737,13 +610,9 @@
                 const newComment = document.createElement('div');
                 newComment.className = 'comment-item';
                 let starsHtml = '';
-                for(let i = 0; i < comment.rating; i++) { starsHtml += '&#9733;'; } // Código da estrela
+                for(let i = 0; i < comment.rating; i++) { starsHtml += '&#9733;'; } 
                 
-                newComment.innerHTML = `
-                    <strong>${comment.user}:</strong>
-                    <p>${comment.text}</p>
-                    <div class="comment-stars">${starsHtml}</div>
-                `;
+                newComment.innerHTML = `<strong>${comment.user}:</strong><p>${comment.text}</p><div class="comment-stars">${starsHtml}</div>`;
                 commentsList.appendChild(newComment);
             });
             commentsList.scrollTop = commentsList.scrollHeight; 
@@ -756,53 +625,35 @@
             star.addEventListener('mouseover', () => {
                 resetInteractiveStars();
                 for (let i = 0; i <= index; i++) {
-                    stars[i].style.color = '#FFD700'; 
-                    stars[i].style.webkitTextStroke = '0'; 
-                    stars[i].style.textShadow = '0 0 2px black';
+                    stars[i].style.color = '#FFD700'; stars[i].style.webkitTextStroke = '0'; stars[i].style.textShadow = '0 0 2px black';
                 }
             });
-
             star.addEventListener('mouseout', () => {
                 resetInteractiveStars();
                 if (currentRating > 0) {
                     for (let i = 0; i < currentRating; i++) {
-                        stars[i].style.color = '#FFD700';
-                        stars[i].style.webkitTextStroke = '0';
-                        stars[i].style.textShadow = '0 0 2px black';
+                        stars[i].style.color = '#FFD700'; stars[i].style.webkitTextStroke = '0'; stars[i].style.textShadow = '0 0 2px black';
                     }
                 }
             });
-
             star.addEventListener('click', () => { currentRating = index + 1; });
         });
 
         function resetInteractiveStars() {
-            stars.forEach(star => {
-                star.style.color = 'transparent';
-                star.style.webkitTextStroke = '1.5px black';
-                star.style.textShadow = 'none';
-            });
+            stars.forEach(star => { star.style.color = 'transparent'; star.style.webkitTextStroke = '1.5px black'; star.style.textShadow = 'none'; });
         }
 
         function submitReview() {
             const text = document.getElementById('new-review-text').value;
-            
             if (currentRating === 0) { alert("Por favor, selecione uma nota nas estrelas!"); return; }
             if (text.trim() === "") { alert("Por favor, escreva sua opinião no quadro!"); return; }
 
             const movie = moviesDatabase[currentViewedMovieIndex];
-            
             movie.ratings.push(currentRating);
             movie.comments.push({ text: text, rating: currentRating, user: 'Você' });
             
-            localStorage.setItem('cinecomentario_filmes', JSON.stringify(moviesDatabase));
-
-            updateAverageStars();
-            loadComments();
-
-            document.getElementById('new-review-text').value = '';
-            currentRating = 0;
-            resetInteractiveStars();
+            updateAverageStars(); loadComments();
+            document.getElementById('new-review-text').value = ''; currentRating = 0; resetInteractiveStars();
         }
     </script>
 </body>
